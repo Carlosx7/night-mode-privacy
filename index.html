@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 暗夜模式 Night Mode</title>
+<meta name="description" content="Night Mode (暗夜模式) Chrome extension privacy policy — collects nothing, runs fully on your device.">
+<style>
+  :root {
+    --bg: #0f0f13;
+    --card: #16161c;
+    --fg: #e8e6f0;
+    --muted: #9a97ad;
+    --line: #26262f;
+    --accent: #a08cf5;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f7fa;
+      --card: #ffffff;
+      --fg: #1b1a22;
+      --muted: #5f5c6e;
+      --line: #e6e4ee;
+      --accent: #6d4fd8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.75 -apple-system, "Segoe UI", Roboto, "Noto Sans CJK SC", "PingFang SC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 34px; }
+  .logo {
+    width: 46px; height: 46px; border-radius: 13px; flex: none;
+    background: radial-gradient(circle at 32% 28%, #2a2440, #17171f);
+    border: 1px solid var(--line);
+    display: grid; place-items: center;
+  }
+  .logo svg { width: 26px; height: 26px; }
+  h1 { font-size: 26px; line-height: 1.3; margin: 0; letter-spacing: -.2px; }
+  .sub { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+  .lang { margin: 0 0 28px; font-size: 13.5px; color: var(--muted); }
+  .lang a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  .lang a:hover { text-decoration: underline; }
+  h2 { font-size: 19px; margin: 38px 0 12px; letter-spacing: -.1px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 9px; }
+  code {
+    background: var(--card); border: 1px solid var(--line); border-radius: 5px;
+    padding: 1px 6px; font: 13.5px/1.6 ui-monospace, Menlo, Consolas, monospace;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 20px 22px; margin: 22px 0;
+  }
+  .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
+  footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 46px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none">
+        <path d="M22.8 21.6A9.2 9.2 0 0 1 12.4 8.2a10 10 0 1 0 10.4 13.4Z"
+              fill="#e9dcff" stroke="#e9dcff" stroke-width="1.2" stroke-linejoin="round"/>
+        <circle cx="24.4" cy="7.6" r="1.7" fill="#fff1bf"/>
+      </svg>
+    </div>
+    <div>
+      <h1>隐私政策 · Privacy Policy</h1>
+      <div class="sub">暗夜模式 Night Mode — Chrome 扩展 / Chrome extension</div>
+    </div>
+  </header>
+
+  <p class="lang"><a href="#zh">中文</a><a href="#en">English</a></p>
+
+  <div class="card">
+    <div class="kicker">摘要 / TL;DR</div>
+    <p style="margin:0">「暗夜模式」不收集、不存储、不传输任何用户数据。没有服务器、没有统计、没有广告、没有远程代码。所有处理都在你的浏览器里完成。</p>
+  </div>
+
+  <h2 id="zh">中文</h2>
+  <p>最后更新：2026 年 12 月 8 日</p>
+  <p>「暗夜模式 Night Mode」（下称“本扩展”）不收集、不存储、不传输任何用户数据。</p>
+  <ul>
+    <li><strong>不联网。</strong>本扩展没有服务器，不发任何网络请求，不含统计分析、广告或远程脚本。</li>
+    <li><strong>只在你的设备上处理。</strong>为了把网页变成暗色，扩展会读取当前页面元素的计算样式（颜色、边框等），并在页面上写入内联样式。这个过程完全在你本机完成，页面内容不会离开浏览器，也不会被记录。</li>
+    <li><strong>本地保存的设置。</strong>仅保存三项：开关状态、配色引擎（智能 / 强力滤镜）、你手动排除的网站域名。这些数据通过 <code>chrome.storage.local</code> 存在你的电脑上，不上传、不跨设备同步、不与任何第三方共享。</li>
+    <li><strong>不使用 Cookie、不跟踪。</strong>本扩展不读取浏览历史，不注入跟踪代码，不识别用户身份。</li>
+    <li><strong>卸载即清除。</strong>卸载扩展会删除上述本地设置。</li>
+    <li><strong>不面向儿童。</strong>本扩展不收集任何年龄或身份信息。</li>
+  </ul>
+  <p>如对本政策有疑问，请联系：<a href="mailto:crls.w.key7@gmail.com">crls.w.key7@gmail.com</a></p>
+
+  <hr>
+
+  <h2 id="en">English</h2>
+  <p>Last updated: December 8, 2026</p>
+  <p>“Night Mode” (the “Extension”) does not collect, store, or transmit any user data.</p>
+  <ul>
+    <li><strong>No network access.</strong> The Extension has no server, makes no network requests, and contains no analytics, advertising, or remote code.</li>
+    <li><strong>Local processing only.</strong> To darken a page, the Extension reads computed styles of page elements (colors, borders) and writes inline style properties into the page. This happens entirely on your device; page content never leaves the browser and is never logged.</li>
+    <li><strong>Locally stored settings.</strong> Only three values are stored: the on/off state, the selected color engine (smart / filter), and the list of hostnames you excluded. They are kept in <code>chrome.storage.local</code> on your machine — not uploaded, not synced, not shared with any third party.</li>
+    <li><strong>No cookies, no tracking.</strong> The Extension does not read your browsing history, inject tracking code, or identify users.</li>
+    <li><strong>Uninstalling</strong> removes these local settings.</li>
+    <li><strong>Not directed at children.</strong> The Extension collects no age or identity information.</li>
+  </ul>
+  <p>Questions about this policy: <a href="mailto:crls.w.key7@gmail.com">crls.w.key7@gmail.com</a></p>
+
+  <hr>
+
+  <h2 id="perms">权限说明 · Why these permissions</h2>
+  <ul>
+    <li><code>host_permissions: &lt;all_urls&gt;</code> — 需要在任意网站生效，才能给页面换色；只读样式、只写页面内联样式。</li>
+    <li><code>scripting</code> — 动态注册/注销内容脚本：关掉开关时页面完全不被注入。</li>
+    <li><code>storage</code> — 仅保存开关、模式、排除的站点（本地）。</li>
+  </ul>
+
+  <footer>
+    暗夜模式 Night Mode · 本页面可离线保存，随时查看。This page contains no scripts, fonts or assets loaded from third parties.
+  </footer>
+</div>
+</body>
+</html>
